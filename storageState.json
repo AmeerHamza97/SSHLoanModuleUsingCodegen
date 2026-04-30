@@ -1,0 +1,49 @@
+{
+  "cookies": [
+    {
+      "name": "token",
+      "value": "O0AEtHYzCwUsIfloeu6ZTVeN6g1EA2kq+8aoLylqXBBCN1krn1DR984wdVGOa9E0BCtwheVzKhIKaZE4VKdVFA==-XitXx9qs9k8rTGjxym+n9AUVzbkLGFpUF/sr4EOPaAOlngtJ6cy1OWzUm2iB6Cd9k+hbplrEUiDUhfmQfUEgiQ==",
+      "domain": "11239477-sb1.extforms.netsuite.com",
+      "path": "/app/site/hosting",
+      "expires": 1778828550.89622,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ak_bmsc",
+      "value": "FFAB0728971FB80282DE0E1B452ED114~000000000000000000000000000000~YAAQLygoF77HiWmdAQAAUNUx3R8XztYtPsabn7LpgmQKd3KFqWTR01khnTzvmsH1Kk41HXlCdpMT4DS9/JmikeHasa3vQ/i2gcCJ1BiE6Ge466XalD8Q3ljvsPeXpyQeTwmLN8TS+i03lGnivZXMFPZMs1qMFeSy7Rdjm1MAd5yFT3QDNA8pNCbe5dhMcMHQGBWNaOtIsUJc9lsIomw3zGAWy9ymjjPre4mFcibEjBa1mnLbluBv7G82ITa9eeBarqVOVKEbMFL/tDzyapWCeuGVeWvxbwZyeO3YCiT6NME9Ksj5n1FPWOYUncK388wfQQcl1nVvZD+cN9kJJsy+waanPFn7IypvXytvmFQhbjc/Wfxhj/en922wi8+iH0Qs9EDpch1Vhi08dHqxnxz7gy75B2JsuvJW",
+      "domain": ".extforms.netsuite.com",
+      "path": "/",
+      "expires": 1777539724.061515,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bm_sv",
+      "value": "8B8183799734B258BAA2A103D43CFD5C~YAAQLygoF9LjiWmdAQAAjx813R8bIMpbKieaGVaysxulyBbcb2CABP3CGCLKHOOJlGx9uUUDDmlUos5tdmISF7ST13+ASANWwatNsKnzGDlQlxEaNxCWa7w89BTqPy6W9GmPXMVMbG9yQrOvucXfS5R5n7suIX509x6aEKig6N56zOAgVTMxGg7sJ6NwUjGs5kpEKKqKg2sqwej51n8jd6o8CvYf2pVIH5IDpMr4H1Hr7fBtGE6GPcmROTHoQM4/ijmM5PPPi+LwbzMo~1",
+      "domain": ".extforms.netsuite.com",
+      "path": "/",
+      "expires": 1777539728.674648,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://11239477-sb1.extforms.netsuite.com",
+      "localStorage": [
+        {
+          "name": "data-bs-theme",
+          "value": "light"
+        },
+        {
+          "name": "data-bs-theme-mode",
+          "value": "light"
+        }
+      ]
+    }
+  ]
+}
