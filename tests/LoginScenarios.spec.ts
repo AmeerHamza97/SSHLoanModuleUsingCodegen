@@ -11,13 +11,6 @@ test('test', async ({ page }) => {
   await page.locator('#togglePassword').click();
   await page.getByRole('button', { name: 'Sign In' }).click();
   await expect(page.locator('.menu-title', { hasText: 'Dashboard' })).toBeVisible();
-  //await expect(page.getByRole('row', { name: '4/24/2026 4/24/2026 10:07:00' })).toBeVisible();
-
-  /*await page.getByRole('link', { name: 'EMP0010 Ameer Hamza' }).click();
-  await expect(page.getByRole('link', { name: '         ' })).toBeVisible();
-
-  await page.getByRole('link', { name: '    Dashboard' }).click();
-  await expect(page.getByRole('row', { name: '4/24/2026 4/24/2026 10:07:00' })).toBeVisible();*/
 
   await page.getByRole('button', { name: 'Logout' }).click();
 });
